@@ -54,8 +54,7 @@ Yopass is a tool designed to securely share sensitive information, such as passw
 
 1. **Use Yopass for Temporary Sharing**
 
-    - Avoid using Yopass for long-term secrets. If the secret is expected to be in use for an extended period, consider other methods such as managed secrets vaults.
-
+    - Avoid using Yopass for long-term secret-sharing. If the secret is expected to be shared for an extended period, consider other methods such as managed secrets vaults.
 !!! important "**Exceptions and Practical Considerations**"
 
     In scenarios where sending both the link and decode key together is necessary (e.g., time-sensitive situations or recipient limitations), ensure that:
