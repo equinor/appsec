@@ -53,7 +53,7 @@ GitHub provides a feature that will prevent pushes from you that contain [suppor
 
 The general idea is to catch secrets in code (and other places) as early as possible. Our recommendation for most teams is:
 
-While your are developing, in your development environment
+While you are developing, in your development environment
 
 - Scan in your local build process (using Trufflehog)
 - Scan in git [pre-commits](../tools/pre-commit-faq.md) (Run a trufflehog scan on commit for example?)

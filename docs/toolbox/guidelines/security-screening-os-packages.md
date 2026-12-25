@@ -66,7 +66,7 @@ Some 3rd party tools can give an idea about project health:
 
 ## Safe screening
 
-??? Tip "Are the safe ways to explore a package?"
+??? Tip "Are there safe ways to explore a package?"
 
     - Packages can contain malicious code in install scripts - examine source code
     - Test / review packages in an isolated environment
