@@ -47,7 +47,7 @@ jobs:
           uv run techdocs-cli generate --no-docker
 
       - name: Federated login
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ vars.APPSEC_VARIA_CLIENT_ID }}
           tenant-id: ${{ vars.TENANT_ID }}
