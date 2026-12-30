@@ -7,7 +7,7 @@
 **Target Audience** - Application teams maintaining or implementing web applications.
 
 Logging and Monitoring are core components of a robust security posture.
-They contribute for the operational health of the application, assist non-repudiation controls, allow for detection of security incidents and support it's investigation.
+They contribute to the operational health of the application, assist non-repudiation controls, allow for detection of security incidents and support their investigation.
 
 In this guideline we address logging for security, maintenance and operational purposes. This is not a single truth, as each application is different. Additional requirements might apply based on the criticality of the application and classification of information managed by it.
 
@@ -27,7 +27,7 @@ Security logging is a huge topic, so we will limit our scope. You should not log
 
     This is **not** a complete list, **not** a minimum requirement, but a **good start** to get ideas.
 
-- Log when state of data changes occur
+- Log when the state of data changes
 - Log when someone tries to gain access to resources they do not have access to
 - Log actions done by administrators
 - Log access to sensitive documents
@@ -44,7 +44,7 @@ It depends on your situation is the "boring answer". If you have a small applica
 
 ### Maintenance & Operational Logging
 
-The application teams should ensure, that logging and monitoring is in place for operational and maintenance purposes.
+The application teams should ensure that logging and monitoring is in place for operational and maintenance purposes.
 
 We recommend that teams address and put into place a logging strategy as soon as possible in the software development life cycle. We have experienced that the later logging is addressed the harder it is to put into place.
 
@@ -78,7 +78,7 @@ We recommend consulting the [GDPR - Privacy by Design Guideline](https://wiki.eq
     The **front-end** is a **public client** as such the logs presented from it cannot be trusted.
 
 Ideally, if **front-end** logging is necessary, a separate logging instance should be set up for both the **back-end** and **front-end**.
-If sharing the same logging instance, we suggest you tag the logs with the source when prevenient from the backend, so it can be easily identified and distinguished which are trusted logs and which are untrusted logs.
+If sharing the same logging instance, we suggest you tag the logs with the source when coming from the backend, so it can be easily identified and distinguished which are trusted logs and which are untrusted logs.
 
 ### Retention Period
 
@@ -86,7 +86,7 @@ In accordance to [TR2375 SR133039](https://docmap.equinor.com/Docmap/page/doc/dm
 
 - Access logs from solutions containing personal data shall be stored for 3 months
 - Logs that enable detection and investigation of incidents shall be stored for 3 months
-- Logs are from applications and systems processing confidential information shall be stored for 18 months
+- Logs from applications and systems processing confidential information shall be stored for 18 months
 
 We do recommend setting up auto deletion of logs after they have passed the intended retention period to reduce cost and manual maintenance.
 

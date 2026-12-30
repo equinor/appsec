@@ -2,7 +2,7 @@
 
 The scope of this guideline is to provide generic security advice for GitHub Actions and specific security advice for using self-hosted runners.
 
-(To have a holistic view on security and threats in a system, we recommend that teams have a **Threat Model for their Software Development Lifecycle**. More informaton on threat modeling can be found [here](../threat-modeling/index.md))
+(To have a holistic view on security and threats in a system, we recommend that teams have a **Threat Model for their Software Development Lifecycle**. More information on threat modeling can be found [here](../threat-modeling/index.md))
 
 ## GitHub Actions in General
 
